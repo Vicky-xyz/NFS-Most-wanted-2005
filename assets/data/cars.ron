@@ -1,0 +1,11 @@
+// Edit cars here, no recompiling needed. Speeds in m/s (x3.6 = km/h).
+[
+    (name: "Falcon GT",    price: 0,      top_speed: 52.0, accel: 20.0, brake: 38.0, handling: 1.9, nitro: 1.4, color: (0.80, 0.10, 0.10)),
+    (name: "Ghost Coupe",  price: 12000,  top_speed: 56.0, accel: 22.0, brake: 40.0, handling: 2.1, nitro: 1.4, color: (0.90, 0.90, 0.92)),
+    (name: "Vortex RS",    price: 18000,  top_speed: 60.0, accel: 24.0, brake: 42.0, handling: 1.9, nitro: 1.5, color: (0.10, 0.40, 0.90)),
+    (name: "Raptor X",     price: 26000,  top_speed: 64.0, accel: 26.0, brake: 44.0, handling: 1.8, nitro: 1.5, color: (0.10, 0.60, 0.20)),
+    (name: "Nova S",       price: 38000,  top_speed: 68.0, accel: 28.0, brake: 46.0, handling: 2.0, nitro: 1.6, color: (0.95, 0.55, 0.05)),
+    (name: "Stallion V8",  price: 52000,  top_speed: 72.0, accel: 30.0, brake: 48.0, handling: 1.7, nitro: 1.6, color: (0.30, 0.05, 0.35)),
+    (name: "Apex Hyper",   price: 80000,  top_speed: 78.0, accel: 34.0, brake: 52.0, handling: 2.0, nitro: 1.7, color: (0.95, 0.85, 0.10)),
+    (name: "Phantom One",  price: 120000, top_speed: 84.0, accel: 38.0, brake: 56.0, handling: 2.2, nitro: 1.8, color: (0.05, 0.05, 0.08)),
+]
