@@ -160,7 +160,8 @@ fn drive(
         let (f, r) = heading(&t);
         // Pick up outside edits to car.speed (spikes, resets, collisions).
         let cur = car.vel.dot(f);
-        car.vel += f * (car.speed - cur);
+        let speed_correction = f * (car.speed - cur);
+        car.vel += speed_correction;
         if frozen {
             car.vel = Vec2::ZERO;
             car.speed = 0.0;

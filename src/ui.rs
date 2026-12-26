@@ -10,7 +10,7 @@ use crate::settings::Settings;
 use crate::track::Track;
 use crate::world::DayNight;
 use bevy::prelude::*;
-use bevy::window::{PrimaryWindow, WindowMode};
+use bevy::window::{MonitorSelection, PrimaryWindow, WindowMode};
 
 pub struct UiPlugin;
 
@@ -671,7 +671,7 @@ fn apply_fullscreen(settings: Res<Settings>, mut windows: Query<&mut Window, Wit
     }
     for mut w in &mut windows {
         w.mode = if settings.fullscreen {
-            WindowMode::BorderlessFullscreen
+            WindowMode::BorderlessFullscreen(MonitorSelection::Primary)
         } else {
             WindowMode::Windowed
         };
